@@ -1,9 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_luciprod_rawlucibatch.label>unfertige Luciferiumschale</sd_luciprod_rawlucibatch.label>
-  <sd_luciprod_rawlucibatch.description>Das unfertige Luciferium benötigt nur einen Produktionsschritt um das fertige Produkt am Drogenlabor herzustellen.(Rezept braucht Neutroamin)</sd_luciprod_rawlucibatch.description>
-  <sd_luciprod_mechanite_oil.label>Roboteröl</sd_luciprod_mechanite_oil.label>
-  <sd_luciprod_mechanite_oil.description>Dies ist die Robotervariante von menschlichem Blut. Es enthält Spuren von kleinen Naniterobotern, welche die großen Roboter von innen am Laufen halten.</sd_luciprod_mechanite_oil.description>
-  <sd_luciprod_prep_mech_corpse.label>vorbereiteter Roboterkörper</sd_luciprod_prep_mech_corpse.label>
-  <sd_luciprod_prep_mech_corpse.description>Der Körper eines abgeschalteten Roboters wird für die Stasiskammer vorbereitet um Roboteröl herzustellen. Kann am Maschinentisch wieder in Einzelteile zerlegt werden.</sd_luciprod_prep_mech_corpse.description>
 </LanguageData>

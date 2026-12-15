@@ -1,7 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_luciprod_distillery.label>chemische Destillieranlage</sd_luciprod_distillery.label>
-  <sd_luciprod_distillery.description>Eine Destillieranlage die 10 Einheiten Roboteröl in 5 Einheiten unfertige Luciferiumschalen umwandelt. Diese können dann genutzt werden um Luciferium am Drogenlabor herzustellen.</sd_luciprod_distillery.description>
-  <sd_luciprod_mechstasispod.label>Roboterstasiskammer</sd_luciprod_mechstasispod.label>
-  <sd_luciprod_mechstasispod.description>Eine Kammer die Roboter am laufen hält um von ihnen Öl zu gewinnen.</sd_luciprod_mechstasispod.description>
 </LanguageData>

@@ -1,7 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_luciprod_distillery.label>destilería química</sd_luciprod_distillery.label>
-  <sd_luciprod_distillery.description>Una destilería convertirá aceite de mecanita en lotes crudos de luciferium. Estos se utilizan para producir píldoras en el laboratorio de drogas.</sd_luciprod_distillery.description>
-  <sd_luciprod_mechstasispod.label>cápsula de estasis mecanoide</sd_luciprod_mechstasispod.label>
-  <sd_luciprod_mechstasispod.description>Una mesa diseñada para mantener en funcionamiento un mecanoide y obtener su aceite de mecanita.</sd_luciprod_mechstasispod.description>
 </LanguageData>
